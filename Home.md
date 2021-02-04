@@ -1,6 +1,10 @@
 ## Welcome to the ExpressLRS-configurator wiki!
 
+Setup screen during boot up:
+![Setup screen](https://github.com/dimitroffs/ExpressLRS-configurator/blob/develop/assets/setup-elrs-configurator.png)
 
+Main screen after successful build:
+![Setup screen](https://github.com/dimitroffs/ExpressLRS-configurator/blob/develop/assets/main-elrs-configurator.png)
 
 ### WHAT IS DONE:
 - on application start:
