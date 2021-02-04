@@ -1,17 +1,18 @@
 Welcome to the ExpressLRS-configurator wiki!
 
-TODO:
-- split elrs-cli and configurator front-end
-- style front-end (icon pack, better ux)
-  * show some loading spinners (clone, pull, build, upload)
-  * show success/error notifications in-app
-  * create main purpose wizard (configure -> select and build -> store or upload -> success or start again)
 
-DONE:
+
+### WHAT IS DONE:
 - on application start:
   * clones ExpressLRS repo locally (if not exists)
   * updates ExpressLRS repo locally (if already cloned)
+  * fetches latest ExpressLRS remote branches from repository
 - open user_defines.txt folder, so user can easily see file and update it via text editor (UX for all properties to be edited will be in second release)
-- select build target from pre-defined list (list is currently hard-coded, could be parsed by platformio config file)
-- build selected target (currently directly calls pio.exe from locally generated python venv (prepared with pre-installed platformio and tools for cli)
-- upload selected target on usb plugged device (depending on target)
+- select build target from list (list is currently parsed by platformio config file)
+- build selected target (calls elrs-cli python add-on for building platformio target)
+- upload selected target on usb plugged device (depending on built target, calls elrs-cli python add-on for uploading)
+- elrs-cli (python add-on) and configurator front-end (electron) are split
+- styled front-end (using Tailwind CSS for ease)
+  * show some loading spinners (clone, pull, build, upload)
+  * show success/error notifications in-app
+  * created main purpose wizard (currently only maps needed steps so we can successfully build and upload ExpressLRS on target device)
